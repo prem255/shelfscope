@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 224 64% 33%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 64% 33%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 64% 33%;
+  --primary: 226 71% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 217 42% 94%;
+  --secondary-foreground: 224 64% 33%;
+  --muted: 217 42% 94%;
+  --muted-foreground: 215 19% 35%;
+  --accent: 217 42% 94%;
+  --accent-foreground: 224 64% 33%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 70% 92%;
+  --input: 214 60% 87%;
+  --ring: 226 71% 40%;
+  --radius: 0.45rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+  }
+}
