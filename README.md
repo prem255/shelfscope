@@ -1,8 +1,10 @@
-# ShelfScope
+# ShelfScopes
 
 CSV explorer that runs entirely in the browser. Drop in a `.csv`, build column
 filters, search, sort, and page through the results — nothing is uploaded or
 persisted; everything lives in the tab.
+
+**Live:** [shelfscopes.netlify.app](https://shelfscopes.netlify.app/)
 
 ## Tech stack
 

@@ -40,11 +40,11 @@ function App() {
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card">
         <div className="container flex h-16 items-center justify-between px-4">
-          <a className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground" href="/" aria-label="ShelfScope home">
+          <a className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground" href="/" aria-label="ShelfScopes home">
             <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground shadow-sm">
               <Columns3 size={18} strokeWidth={2.2} />
             </span>
-            <span>Shelf<span className="font-normal text-muted-foreground">Scope</span></span>
+            <span>Shelf<span className="font-normal text-muted-foreground">Scopes</span></span>
           </a>
           <div className="flex items-center gap-5 text-xs text-muted-foreground">
             <span className="hidden items-center gap-2 sm:flex"><span className="size-2 rounded-full bg-emerald-500" />Files stay in your browser</span>
@@ -127,7 +127,7 @@ function App() {
           </div>
         </section>
         <footer className="mt-8 flex items-center justify-between border-t pt-4 text-xs text-muted-foreground">
-          <span className="flex items-center gap-2 font-semibold text-foreground"><span className="grid size-5 place-items-center rounded bg-primary/10 text-[10px] text-primary">S</span> ShelfScope</span>
+          <span className="flex items-center gap-2 font-semibold text-foreground"><span className="grid size-5 place-items-center rounded bg-primary/10 text-[10px] text-primary">S</span> ShelfScopes</span>
           <span>Simple tools for clearer data.</span>
         </footer>
       </main>
